@@ -1,0 +1,17 @@
+{
+  "name": "nur-combinator-local",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:reset": "supabase db reset",
+    "dev": "npm --prefix apps/web run dev",
+    "dev:local": "concurrently -k \"supabase start\" \"npm --prefix apps/web run dev\"",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "supabase": "^2.76.8"
+  }
+}
